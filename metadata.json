@@ -1,0 +1,6 @@
+{
+  "name": "PeopleLedger EMS",
+  "description": "Employee Management System with role-based access, Google Sign-In, compensation tracking, monthly payroll processing, and PDF payslips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
